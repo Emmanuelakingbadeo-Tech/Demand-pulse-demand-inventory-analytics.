@@ -1,1 +1,1 @@
-Dashboard screenshots for the Demand Pulse power BI projects.
+Dashboard screenshots for the Demand Pulse Power BI projects.
