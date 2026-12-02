@@ -104,3 +104,23 @@ The Value field is retained as supplied in the source dataset and is not assumed
 Project: Demand Pulse — Demand & Inventory Intelligence
 Tool: Microsoft Power BI
 Dataset: 50,000 records
+
+
+## Dashboard Preview
+
+The Demand Pulse report consists of five interactive pages, each providing a different perspective on product demand and warehouse activity.
+
+### 1. Executive Pulse
+![Executive Pulse](screenshots/Executive%20pulse.png)
+
+### 2. Demand Intelligence
+![Demand Intelligence](screenshots/Demand%20Intelligence.png)
+
+### 3. Product & Warehouse
+![Product and Warehouse](screenshots/product-warehouse.png)
+
+### 4. Extreme Demand
+![Extreme Demand](screenshots/extreme%20-%20demand.png)
+
+### 5. Business Actions
+![Business Actions](screenshots/business%20action.png)
